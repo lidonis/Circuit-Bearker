@@ -1,6 +1,6 @@
 [versions]
 jdk = "17"
-kotlin = "2.4.10"
+kotlin = "2.4.21"
 ktor = "3.6.2"
 kotest = "6.2.4"
 detekt = "1.23.8"
