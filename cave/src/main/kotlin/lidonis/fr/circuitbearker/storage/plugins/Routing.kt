@@ -30,7 +30,7 @@ fun Application.configureRouting(bearsUseCases: BearsUseCases) {
     post<BearsResource> {
       val bearRequest = call.receive<BearRequest>()
       val bear = bearsUseCases.create(CreateCommand(bearRequest.name))
-      call.response.headers.append(HttpHeaders.Location, this@routing.application.path(bear.id.toResource()))
+      call.response.headers.append(HttpHeaders.Location, this@configureRouting.path(bear.id.toResource()))
       call.respond(
         status = HttpStatusCode.Created,
         message = bear.toBearBody()
